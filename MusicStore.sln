@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicStore.Api", "src\MusicStore.Api\MusicStore.Api.csproj", "{8975DFC5-3B1F-4F35-9A13-17A7C9C153B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicStore.Entities", "src\MusicStore.Entities\MusicStore.Entities.csproj", "{9366A7A2-7504-4FD6-B4B6-171E478EE19D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicStore.Repositories", "src\MusicStore.Repositories\MusicStore.Repositories.csproj", "{752F2D4B-057D-4454-B7BB-3A8AB36F678C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicStore.Persistence", "src\MusicStore.Persistence\MusicStore.Persistence.csproj", "{57DA1BA3-1161-44B8-8A20-03F3AAC5C29C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicStore.Dto", "src\MusicStore.Dto\MusicStore.Dto.csproj", "{517526C9-DBC5-41D5-9AA6-8F2FCDAAB9E0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8975DFC5-3B1F-4F35-9A13-17A7C9C153B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8975DFC5-3B1F-4F35-9A13-17A7C9C153B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8975DFC5-3B1F-4F35-9A13-17A7C9C153B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8975DFC5-3B1F-4F35-9A13-17A7C9C153B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9366A7A2-7504-4FD6-B4B6-171E478EE19D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9366A7A2-7504-4FD6-B4B6-171E478EE19D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9366A7A2-7504-4FD6-B4B6-171E478EE19D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9366A7A2-7504-4FD6-B4B6-171E478EE19D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{752F2D4B-057D-4454-B7BB-3A8AB36F678C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{752F2D4B-057D-4454-B7BB-3A8AB36F678C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{752F2D4B-057D-4454-B7BB-3A8AB36F678C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{752F2D4B-057D-4454-B7BB-3A8AB36F678C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57DA1BA3-1161-44B8-8A20-03F3AAC5C29C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57DA1BA3-1161-44B8-8A20-03F3AAC5C29C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57DA1BA3-1161-44B8-8A20-03F3AAC5C29C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57DA1BA3-1161-44B8-8A20-03F3AAC5C29C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{517526C9-DBC5-41D5-9AA6-8F2FCDAAB9E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{517526C9-DBC5-41D5-9AA6-8F2FCDAAB9E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{517526C9-DBC5-41D5-9AA6-8F2FCDAAB9E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{517526C9-DBC5-41D5-9AA6-8F2FCDAAB9E0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
