@@ -2,6 +2,9 @@ using Microsoft.EntityFrameworkCore;
 using MusicStore.Persistence;
 using MusicStore.Repositories.Abstractions;
 using MusicStore.Repositories.Implementations;
+using MusicStore.Services.Abstractions;
+using MusicStore.Services.implementations;
+using MusicStore.Services.Profiles;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -14,14 +17,24 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-//Configuring context
+//Configurando el contexto
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
 {
-    options.UseSqlServer(builder.Configuration.GetConnectionString("defaultConnection"));
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
 });
 
-//Registering Services
+//Register Services 
 builder.Services.AddScoped<IGenreRepository, GenreRepository>();
+builder.Services.AddScoped<IConcertRepository, ConcertRepository>();
+builder.Services.AddScoped<IConcertService, ConcertService>();
+builder.Services.AddScoped<IGenreService, GenreService>();
+
+//Registro de Automapper
+builder.Services.AddAutoMapper(config =>
+{
+    config.AddProfile<ConcertProfile>();
+    config.AddProfile<GenreProfile>();
+});
 
 var app = builder.Build();
 

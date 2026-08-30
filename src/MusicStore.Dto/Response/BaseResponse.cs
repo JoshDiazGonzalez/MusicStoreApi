@@ -1,7 +1,8 @@
-﻿namespace MusicStore.Dto.Response;
-
-public class BaseResponse
+﻿namespace MusicStore.Dto.Response
 {
-    public bool Success { get; set; }
-    public string? ErrorMessage { get; set; }
+    public class BaseResponse
+    {
+        public bool Success { get; set; }
+        public string? ErrorMessage { get; set; }
+    }
 }

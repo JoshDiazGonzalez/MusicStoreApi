@@ -1,6 +1,7 @@
-﻿namespace MusicStore.Dto.Response;
-
-public class BaseResponseGeneric<T> : BaseResponse
+﻿namespace MusicStore.Dto.Response
 {
-    public T? Data { get; set; }
+    public class BaseResponseGeneric<T> : BaseResponse
+    {
+        public T? Data { get; set; }
+    }
 }

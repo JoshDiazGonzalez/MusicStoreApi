@@ -1,14 +1,8 @@
-﻿using MusicStore.Dto.Request;
-using MusicStore.Dto.Response;
-using MusicStore.Entities;
+﻿using MusicStore.Entities;
 
-namespace MusicStore.Repositories.Abstractions;
-
-public interface IGenreRepository
+namespace MusicStore.Repositories.Abstractions
 {
-    Task<List<GenreResponseDto>> GetAsync();
-    Task<GenreResponseDto?> GetAsync(int id);
-    Task<int> AddAsync(GenreRequestDto genre);
-    Task UpdateAsync(int id, GenreRequestDto genre);
-    Task DeleteAsync(int id);
+    public interface IGenreRepository : IRepositoryBase<Genre>
+    {
+    }
 }
